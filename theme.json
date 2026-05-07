@@ -1,0 +1,168 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "720px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "palette": [
+        {
+          "name": "Primary",
+          "slug": "primary",
+          "color": "#1C1C1C"
+        },
+        {
+          "name": "Secondary",
+          "slug": "secondary",
+          "color": "#EDE6DC"
+        },
+        {
+          "name": "Accent",
+          "slug": "accent",
+          "color": "#6B6B6B"
+        },
+        {
+          "name": "Background Main",
+          "slug": "bg-main",
+          "color": "#F7F4EF"
+        },
+        {
+          "name": "Background Section",
+          "slug": "bg-section",
+          "color": "#EDE6DC"
+        },
+        {
+          "name": "Background Card",
+          "slug": "bg-card",
+          "color": "#FFFFFF"
+        },
+        {
+          "name": "Background Footer",
+          "slug": "bg-footer",
+          "color": "#111111"
+        },
+        {
+          "name": "Text Primary",
+          "slug": "text-primary",
+          "color": "#1A1A1A"
+        },
+        {
+          "name": "Text Secondary",
+          "slug": "text-secondary",
+          "color": "#6B6B6B"
+        },
+        {
+          "name": "Text Disabled",
+          "slug": "text-disabled",
+          "color": "#BDBDBD"
+        },
+        {
+          "name": "Text Inverse",
+          "slug": "text-inverse",
+          "color": "#FFFFFF"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Instrument Sans\", sans-serif",
+          "name": "Instrument Sans",
+          "slug": "instrument-sans"
+        },
+        {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "name": "System Sans",
+          "slug": "system-sans"
+        }
+      ],
+      "fontSizes": [
+        {
+          "name": "Small",
+          "slug": "small",
+          "size": "0.875rem"
+        },
+        {
+          "name": "Medium",
+          "slug": "medium",
+          "size": "1rem"
+        },
+        {
+          "name": "Large",
+          "slug": "large",
+          "size": "1.5rem"
+        },
+        {
+          "name": "XL",
+          "slug": "x-large",
+          "size": "2rem"
+        }
+      ]
+    },
+    "spacing": {
+      "units": [
+        "px",
+        "rem",
+        "%",
+        "vh",
+        "vw"
+      ],
+      "blockGap": true
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|bg-main",
+      "text": "var:preset|color|text-primary"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|instrument-sans",
+      "lineHeight": "1.6"
+    },
+    "spacing": {
+      "blockGap": "1.25rem"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "var:preset|color|accent"
+        },
+        ":hover": {
+          "color": {
+            "text": "var:preset|color|primary"
+          }
+        }
+      }
+    },
+    "blocks": {
+      "core/site-title": {
+        "typography": {
+          "fontWeight": "700"
+        }
+      },
+      "core/navigation-link": {
+        "typography": {
+          "textTransform": "uppercase",
+          "fontSize": "0.875rem",
+          "letterSpacing": "0.04em"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

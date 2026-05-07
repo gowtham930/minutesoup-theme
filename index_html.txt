@@ -1,0 +1,701 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v27.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<link rel="canonical" href="https://minutesoups.com/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="minutesoups.com" />
+	<meta property="og:url" content="https://minutesoups.com/" />
+	<meta property="og:site_name" content="minutesoups.com" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://minutesoups.com/","url":"https://minutesoups.com/","name":"minutesoups.com -","isPartOf":{"@id":"https://minutesoups.com/#website"},"about":{"@id":"https://minutesoups.com/#/schema/person/b033795cf5c4f97759863138cbb15fc2"},"breadcrumb":{"@id":"https://minutesoups.com/#breadcrumb"},"inLanguage":"en-US"},{"@type":"BreadcrumbList","@id":"https://minutesoups.com/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://minutesoups.com/#website","url":"https://minutesoups.com/","name":"minutesoups.com","description":"","publisher":{"@id":"https://minutesoups.com/#/schema/person/b033795cf5c4f97759863138cbb15fc2"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://minutesoups.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":["Person","Organization"],"@id":"https://minutesoups.com/#/schema/person/b033795cf5c4f97759863138cbb15fc2","name":"Minute Soups","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://minutesoups.com/#/schema/person/image/","url":"https://secure.gravatar.com/avatar/b04f47479c97f5141b85be2631169f8cba0eefb099f0992f686393531865e65b?s=96&d=mm&r=g","contentUrl":"https://secure.gravatar.com/avatar/b04f47479c97f5141b85be2631169f8cba0eefb099f0992f686393531865e65b?s=96&d=mm&r=g","caption":"Minute Soups"},"logo":{"@id":"https://minutesoups.com/#/schema/person/image/"},"sameAs":["http://minutesoups.com"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<title>minutesoups.com -</title>
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="minutesoups.com &raquo; Feed" href="https://minutesoups.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="minutesoups.com &raquo; Comments Feed" href="https://minutesoups.com/comments/feed/" />
+<style id='wp-img-auto-sizes-contain-inline-css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+
+<style id='wp-emoji-styles-inline-css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id='wp-block-library-inline-css'>
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<link rel='stylesheet' id='woocommerce-blocktheme-css' href='https://minutesoups.com/wp-content/plugins/woocommerce/assets/css/woocommerce-blocktheme.css?ver=10.5.2' media='all' />
+<style id='global-styles-inline-css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--primary: #1C1C1C;--wp--preset--color--secondary: #EDE6DC;--wp--preset--color--accent: #6B6B6B;--wp--preset--color--bg-main: #F7F4EF;--wp--preset--color--bg-section: #EDE6DC;--wp--preset--color--bg-card: #FFFFFF;--wp--preset--color--bg-footer: #111111;--wp--preset--color--text-primary: #1A1A1A;--wp--preset--color--text-secondary: #6B6B6B;--wp--preset--color--text-disabled: #BDBDBD;--wp--preset--color--text-inverse: #FFFFFF;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.682), 20px);--wp--preset--font-size--large: clamp(22.041px, 1.378rem + ((1vw - 3.2px) * 1.586), 36px);--wp--preset--font-size--x-large: clamp(25.014px, 1.563rem + ((1vw - 3.2px) * 1.93), 42px);--wp--preset--font-family--instrument-sans: "Instrument Sans", sans-serif;--wp--preset--font-family--system-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:root { --wp--style--global--content-size: 720px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 1.25rem; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 1.25rem; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 1.25rem;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 1.25rem;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 1.25rem;}:root :where(.is-layout-grid){gap: 1.25rem;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{background-color: var(--wp--preset--color--bg-main);color: var(--wp--preset--color--text-primary);font-family: var(--wp--preset--font-family--instrument-sans);line-height: 1.6;padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){color: var(--wp--preset--color--accent);text-decoration: underline;}:root :where(a:where(:not(.wp-element-button)):hover){color: var(--wp--preset--color--primary);}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-color{color: var(--wp--preset--color--primary) !important;}.has-secondary-color{color: var(--wp--preset--color--secondary) !important;}.has-accent-color{color: var(--wp--preset--color--accent) !important;}.has-bg-main-color{color: var(--wp--preset--color--bg-main) !important;}.has-bg-section-color{color: var(--wp--preset--color--bg-section) !important;}.has-bg-card-color{color: var(--wp--preset--color--bg-card) !important;}.has-bg-footer-color{color: var(--wp--preset--color--bg-footer) !important;}.has-text-primary-color{color: var(--wp--preset--color--text-primary) !important;}.has-text-secondary-color{color: var(--wp--preset--color--text-secondary) !important;}.has-text-disabled-color{color: var(--wp--preset--color--text-disabled) !important;}.has-text-inverse-color{color: var(--wp--preset--color--text-inverse) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-background-color{background-color: var(--wp--preset--color--primary) !important;}.has-secondary-background-color{background-color: var(--wp--preset--color--secondary) !important;}.has-accent-background-color{background-color: var(--wp--preset--color--accent) !important;}.has-bg-main-background-color{background-color: var(--wp--preset--color--bg-main) !important;}.has-bg-section-background-color{background-color: var(--wp--preset--color--bg-section) !important;}.has-bg-card-background-color{background-color: var(--wp--preset--color--bg-card) !important;}.has-bg-footer-background-color{background-color: var(--wp--preset--color--bg-footer) !important;}.has-text-primary-background-color{background-color: var(--wp--preset--color--text-primary) !important;}.has-text-secondary-background-color{background-color: var(--wp--preset--color--text-secondary) !important;}.has-text-disabled-background-color{background-color: var(--wp--preset--color--text-disabled) !important;}.has-text-inverse-background-color{background-color: var(--wp--preset--color--text-inverse) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-border-color{border-color: var(--wp--preset--color--primary) !important;}.has-secondary-border-color{border-color: var(--wp--preset--color--secondary) !important;}.has-accent-border-color{border-color: var(--wp--preset--color--accent) !important;}.has-bg-main-border-color{border-color: var(--wp--preset--color--bg-main) !important;}.has-bg-section-border-color{border-color: var(--wp--preset--color--bg-section) !important;}.has-bg-card-border-color{border-color: var(--wp--preset--color--bg-card) !important;}.has-bg-footer-border-color{border-color: var(--wp--preset--color--bg-footer) !important;}.has-text-primary-border-color{border-color: var(--wp--preset--color--text-primary) !important;}.has-text-secondary-border-color{border-color: var(--wp--preset--color--text-secondary) !important;}.has-text-disabled-border-color{border-color: var(--wp--preset--color--text-disabled) !important;}.has-text-inverse-border-color{border-color: var(--wp--preset--color--text-inverse) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-instrument-sans-font-family{font-family: var(--wp--preset--font-family--instrument-sans) !important;}.has-system-sans-font-family{font-family: var(--wp--preset--font-family--system-sans) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<style id='wp-block-template-skip-link-inline-css'>
+
+		.skip-link.screen-reader-text {
+			border: 0;
+			clip-path: inset(50%);
+			height: 1px;
+			margin: -1px;
+			overflow: hidden;
+			padding: 0;
+			position: absolute !important;
+			width: 1px;
+			word-wrap: normal !important;
+		}
+
+		.skip-link.screen-reader-text:focus {
+			background-color: #eee;
+			clip-path: none;
+			color: #444;
+			display: block;
+			font-size: 1em;
+			height: auto;
+			left: 5px;
+			line-height: normal;
+			padding: 15px 23px 14px;
+			text-decoration: none;
+			top: 5px;
+			width: auto;
+			z-index: 100000;
+		}
+/*# sourceURL=wp-block-template-skip-link-inline-css */
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://minutesoups.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5' media='all' />
+<link rel='stylesheet' id='woocommerce-layout-css' href='https://minutesoups.com/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=10.5.2' media='all' />
+<link rel='stylesheet' id='woocommerce-smallscreen-css' href='https://minutesoups.com/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=10.5.2' media='only screen and (max-width: 768px)' />
+<link rel='stylesheet' id='woocommerce-general-css' href='https://minutesoups.com/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=10.5.2' media='all' />
+<style id='woocommerce-inline-inline-css'>
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<link rel='stylesheet' id='hostinger-reach-subscription-block-css' href='https://minutesoups.com/wp-content/plugins/hostinger-reach/frontend/dist/blocks/subscription.css?ver=1771660349' media='all' />
+<link rel='stylesheet' id='deepwebstudio-instrument-sans-css' href='https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&#038;display=swap' media='all' />
+<link rel='stylesheet' id='deepwebstudio-theme-style-css' href='https://minutesoups.com/wp-content/themes/deepwebstudio/style.css?ver=1771858584' media='all' />
+<script src="https://minutesoups.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script src="https://minutesoups.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script src="https://minutesoups.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.10.5.2" id="wc-jquery-blockui-js" defer data-wp-strategy="defer"></script>
+<script id="wc-add-to-cart-js-extra">
+var wc_add_to_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_view_cart":"View cart","cart_url":"https://minutesoups.com/cart/","is_cart":"","cart_redirect_after_add":"no"};
+//# sourceURL=wc-add-to-cart-js-extra
+</script>
+<script src="https://minutesoups.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=10.5.2" id="wc-add-to-cart-js" defer data-wp-strategy="defer"></script>
+<script src="https://minutesoups.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.10.5.2" id="wc-js-cookie-js" defer data-wp-strategy="defer"></script>
+<script id="woocommerce-js-extra">
+var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_password_show":"Show password","i18n_password_hide":"Hide password"};
+//# sourceURL=woocommerce-js-extra
+</script>
+<script src="https://minutesoups.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=10.5.2" id="woocommerce-js" defer data-wp-strategy="defer"></script>
+<link rel="https://api.w.org/" href="https://minutesoups.com/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://minutesoups.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.9.1" />
+<meta name="generator" content="WooCommerce 10.5.2" />
+	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<link rel="icon" href="https://minutesoups.com/wp-content/uploads/2026/02/cropped-SEVENTHNATURESLOGBLACK@4x-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://minutesoups.com/wp-content/uploads/2026/02/cropped-SEVENTHNATURESLOGBLACK@4x-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://minutesoups.com/wp-content/uploads/2026/02/cropped-SEVENTHNATURESLOGBLACK@4x-180x180.png" />
+<meta name="msapplication-TileImage" content="https://minutesoups.com/wp-content/uploads/2026/02/cropped-SEVENTHNATURESLOGBLACK@4x-270x270.png" />
+</head>
+
+<body class="home blog wp-embed-responsive wp-theme-deepwebstudio theme-deepwebstudio woocommerce-uses-block-theme woocommerce-block-theme-has-button-styles woocommerce-no-js">
+
+<div class="wp-site-blocks"><header class="wp-block-template-part">
+<header class="luxury-header" aria-label="Primary">
+  <div class="luxury-header__inner">
+
+      <p>      <a class="luxury-header__brand luxury-header__brand--logo" href="https://minutesoups.com/" rel="home" aria-label="minutesoups.com"><img class="luxury-header__brand-logo" src="http://minutesoups.com/wp-content/uploads/2026/02/logowhite-scaled-1.webp?ver=1771826771" alt="minutesoups.com" loading="eager" decoding="async" /></a></p>
+
+
+
+    <nav class="luxury-header__nav" aria-label="Main menu">
+
+      <p>      <span class="luxury-header__menu-links"><a href="https://minutesoups.com/shop/">Shop</a><a href="https://minutesoups.com/our-story/">Our Story</a><a href="https://minutesoups.com/contact-us/">Contact Us</a><a href="https://minutesoups.com/faqs/">FAQ&#039;s</a><a href="https://minutesoups.com/blog/">Blog</a></span></p>
+
+
+    </nav>
+
+    <div class="luxury-header__icons" aria-label="Utility actions">
+
+      <p>      <a href="https://minutesoups.com/track-order/" aria-label="Track Order"><svg viewBox="0 0 24 24" fill="none"><path d="M2.5 6.5h12v9h-12z"></path><path d="M14.5 9h3.8l3.2 3.2v3.3h-7z"></path><circle cx="7.5" cy="18.5" r="2"></circle><circle cx="17.5" cy="18.5" r="2"></circle></svg></a></p>
+
+
+      <a href="#" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M7 8.5V7.2A4.8 4.8 0 0 1 11.8 2.5h.4A4.8 4.8 0 0 1 17 7.2v1.3"></path>
+          <path d="M5.5 8.5h13l-.9 11a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8l-.9-11Z"></path>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+</header>
+
+<section class="hero-slider" data-autoplay="5000" aria-label="Featured projects">
+<div class="hero-slider__slides">
+<article class="hero-slider__slide hero-slider__slide--left-center is-active" aria-hidden="false">
+					<img class="hero-slider__slide-image" src="https://minutesoups.com/wp-content/themes/deepwebstudio/assets/images/slider/minute_soup_slide_1.webp" alt="Minute Soups moringa blend hero image" loading="eager" /></p>
+<div class="hero-slider__overlay"></div>
+<div class="hero-slider__content">
+<p class="hero-slider__eyebrow">Daily Greens, Made Effortless</p>
+<h2 class="hero-slider__title">Steep Your Way to Clean, Savoury Wellness</h2>
+<p>						<a class="hero-slider__cta" href="https://minutesoups.com/product/moringa-blend-2/">Shop Now</a>					</div>
+</article>
+<article class="hero-slider__slide hero-slider__slide--center" aria-hidden="true">
+					<img class="hero-slider__slide-image" src="https://minutesoups.com/wp-content/themes/deepwebstudio/assets/images/slider/minute_soup_slide_2.webp" alt="Minute Soups hibiscus blend hero image" loading="lazy" /></p>
+<div class="hero-slider__overlay"></div>
+<div class="hero-slider__content">
+<p class="hero-slider__eyebrow">Floral. Tangy. Naturally Caffeine-Free.</p>
+<h2 class="hero-slider__title">A Bright Hibiscus Sip for Light, Everyday Resets</h2>
+<p>						<a class="hero-slider__cta" href="https://minutesoups.com/product/hibiscus-blend/">Shop Now</a>
+					</div>
+</article>
+<article class="hero-slider__slide hero-slider__slide--top-right" aria-hidden="true">
+					<img class="hero-slider__slide-image" src="https://minutesoups.com/wp-content/themes/deepwebstudio/assets/images/slider/Butterfly_blue_pea_slider_3.webp" alt="Minute Soups blue pea blend hero image" loading="lazy" /></p>
+<div class="hero-slider__overlay"></div>
+<div class="hero-slider__content">
+<p class="hero-slider__eyebrow">Calm in 3-4 Minutes</p>
+<h2 class="hero-slider__title">Pure. Blue. Unwind.</h2>
+<p>						<a class="hero-slider__cta" href="https://minutesoups.com/product/blue-pea-blend/">Shop Now</a>
+					</div>
+</article></div>
+<div class="hero-slider__pagination" aria-label="Slider pagination"></div>
+</section>
+
+
+<section class="top-sellers" data-top-sellers-carousel aria-labelledby="top-sellers-title">
+<div class="top-sellers__container">
+<div class="top-sellers__header">
+<h2 id="top-sellers-title" class="top-sellers__title">Top Sellers</h2>
+</div>
+<div class="top-sellers__controls"><button class="top-sellers__arrow top-sellers__arrow--prev" type="button" aria-label="Previous products"><span aria-hidden="true">&larr;</span></button><button class="top-sellers__arrow top-sellers__arrow--next" type="button" aria-label="Next products"><span aria-hidden="true">&rarr;</span></button></div>
+<div class="top-sellers__track-wrap">
+<div class="top-sellers__track" tabindex="0">
+<article class="top-sellers__card" data-product-url="https://minutesoups.com/product/moringa-herbal-dip-soup/" data-product-slug="moringa-herbal-dip-soup" data-product-id="65">
+<div class="top-sellers__media"><img class="top-sellers__image top-sellers__image--primary" src="https://minutesoups.com/wp-content/uploads/2026/02/Moringa-600x600.webp" alt="Moringa Herbal Dip Soup" loading="lazy" /><img class="top-sellers__image top-sellers__image--hover" src="https://minutesoups.com/wp-content/uploads/2026/02/2.-minute-soups-moringa-herbal-broth-mix-1-scaled-600x600.webp" alt="Moringa Herbal Dip Soup alternate view" loading="lazy" /></div>
+<div class="top-sellers__content">
+<h3 class="top-sellers__product-title">Moringa Herbal Dip Soup</h3>
+<p class="top-sellers__rating" aria-label="Rated 5.0 out of 5">5.0 / 5</p>
+<p class="top-sellers__price"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&#8377;</span>299.00</span></p>
+<p><button class="top-sellers__cart" type="button">Add to Cart</button></div>
+</article>
+<article class="top-sellers__card" data-product-url="https://minutesoups.com/product/minute-soups-starter-trial-pack/" data-product-slug="minute-soups-starter-trial-pack" data-product-id="130">
+<div class="top-sellers__media"><img class="top-sellers__image top-sellers__image--primary" src="https://minutesoups.com/wp-content/uploads/2026/02/trial_product_image-600x600.webp" alt="Minute Soups – Starter Trial Pack" loading="lazy" /><img class="top-sellers__image top-sellers__image--hover" src="https://minutesoups.com/wp-content/uploads/2026/02/trial_open_box-600x600.webp" alt="Minute Soups – Starter Trial Pack alternate view" loading="lazy" /></div>
+<div class="top-sellers__content">
+<h3 class="top-sellers__product-title">Minute Soups – Starter Trial Pack</h3>
+<p class="top-sellers__rating">New</p>
+<p class="top-sellers__price"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&#8377;</span>249.00</span></p>
+<p><button class="top-sellers__cart" type="button">Add to Cart</button></div>
+</article>
+<article class="top-sellers__card" data-product-url="https://minutesoups.com/product/curry-leaves-dip-soup/" data-product-slug="curry-leaves-dip-soup" data-product-id="100">
+<div class="top-sellers__media"><img class="top-sellers__image top-sellers__image--primary" src="https://minutesoups.com/wp-content/uploads/2026/02/Curry-leaves-600x600.webp" alt="Curry Leaves Dip Soup" loading="lazy" /><img class="top-sellers__image top-sellers__image--hover" src="https://minutesoups.com/wp-content/uploads/2026/02/2.-minutesoups-curry-leaves-scaled-600x600.webp" alt="Curry Leaves Dip Soup alternate view" loading="lazy" /></div>
+<div class="top-sellers__content">
+<h3 class="top-sellers__product-title">Curry Leaves Dip Soup</h3>
+<p class="top-sellers__rating" aria-label="Rated 5.0 out of 5">5.0 / 5</p>
+<p class="top-sellers__price"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&#8377;</span>299.00</span></p>
+<p><button class="top-sellers__cart" type="button">Add to Cart</button></div>
+</article>
+<article class="top-sellers__card" data-product-url="https://minutesoups.com/product/balloon-vine-mudakathan-herbal-dip-soup/" data-product-slug="balloon-vine-mudakathan-herbal-dip-soup" data-product-id="99">
+<div class="top-sellers__media"><img class="top-sellers__image top-sellers__image--primary" src="https://minutesoups.com/wp-content/uploads/2026/02/Ballon-vine-600x600.webp" alt="Balloon Vine (Mudakathan) Herbal Dip Soup" loading="lazy" /><img class="top-sellers__image top-sellers__image--hover" src="https://minutesoups.com/wp-content/uploads/2026/02/2.-minutesoups-balloon-vine-scaled-600x600.webp" alt="Balloon Vine (Mudakathan) Herbal Dip Soup alternate view" loading="lazy" /></div>
+<div class="top-sellers__content">
+<h3 class="top-sellers__product-title">Balloon Vine (Mudakathan) Herbal Dip Soup</h3>
+<p class="top-sellers__rating">New</p>
+<p class="top-sellers__price"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&#8377;</span>299.00</span></p>
+<p><button class="top-sellers__cart" type="button">Add to Cart</button></div>
+</article>
+<article class="top-sellers__card" data-product-url="https://minutesoups.com/product/blue-butterfly-pea-flower-dip-soup/" data-product-slug="blue-butterfly-pea-flower-dip-soup" data-product-id="98">
+<div class="top-sellers__media"><img class="top-sellers__image top-sellers__image--primary" src="https://minutesoups.com/wp-content/uploads/2026/02/Butterfly-Pea-600x600.webp" alt="Blue Butterfly Pea Flower Dip Soup" loading="lazy" /><img class="top-sellers__image top-sellers__image--hover" src="https://minutesoups.com/wp-content/uploads/2026/02/2.-minutesoups-blue-oea-scaled-600x600.webp" alt="Blue Butterfly Pea Flower Dip Soup alternate view" loading="lazy" /></div>
+<div class="top-sellers__content">
+<h3 class="top-sellers__product-title">Blue Butterfly Pea Flower Dip Soup</h3>
+<p class="top-sellers__rating">New</p>
+<p class="top-sellers__price"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&#8377;</span>299.00</span></p>
+<p><button class="top-sellers__cart" type="button">Add to Cart</button></div>
+</article>
+<article class="top-sellers__card" data-product-url="https://minutesoups.com/product/hibiscus-flower-dip-soup/" data-product-slug="hibiscus-flower-dip-soup" data-product-id="97">
+<div class="top-sellers__media"><img class="top-sellers__image top-sellers__image--primary" src="https://minutesoups.com/wp-content/uploads/2026/02/Hibiscus-600x600.webp" alt="Hibiscus Flower Dip Soup" loading="lazy" /><img class="top-sellers__image top-sellers__image--hover" src="https://minutesoups.com/wp-content/uploads/2026/02/2.minutesoups-hibiscus-scaled-600x600.webp" alt="Hibiscus Flower Dip Soup alternate view" loading="lazy" /></div>
+<div class="top-sellers__content">
+<h3 class="top-sellers__product-title">Hibiscus Flower Dip Soup</h3>
+<p class="top-sellers__rating">New</p>
+<p class="top-sellers__price"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&#8377;</span>299.00</span></p>
+<p><button class="top-sellers__cart" type="button">Add to Cart</button></div>
+</article>
+<article class="top-sellers__card" data-product-url="https://minutesoups.com/product/amla-herbal-dip-soup/" data-product-slug="amla-herbal-dip-soup" data-product-id="96">
+<div class="top-sellers__media"><img class="top-sellers__image top-sellers__image--primary" src="https://minutesoups.com/wp-content/uploads/2026/02/Amla-600x600.webp" alt="Amla Herbal Dip Soup" loading="lazy" /><img class="top-sellers__image top-sellers__image--hover" src="https://minutesoups.com/wp-content/uploads/2026/02/amala_cb-600x600.webp" alt="Amla Herbal Dip Soup alternate view" loading="lazy" /></div>
+<div class="top-sellers__content">
+<h3 class="top-sellers__product-title">Amla Herbal Dip Soup</h3>
+<p class="top-sellers__rating" aria-label="Rated 5.0 out of 5">5.0 / 5</p>
+<p class="top-sellers__price"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&#8377;</span>299.00</span></p>
+<p><button class="top-sellers__cart" type="button">Add to Cart</button></div>
+</article>
+</div>
+</div>
+</div>
+</section>
+
+
+		<section class="offer-code-banner" aria-labelledby="offer-code-banner-title">
+			<div class="offer-code-banner__inner">
+				<div class="offer-code-banner__content">
+					<p class="offer-code-banner__eyebrow">Limited Time Coupon</p>
+					<h2 id="offer-code-banner-title" class="offer-code-banner__title">Claim Your Limited-Time Coupon</h2>
+					<div class="offer-code-banner__urgency-wrap">
+						<p class="offer-code-banner__urgency" data-offer-countdown data-expiry="2026-03-01T23:59:00+00:00">Ends Sunday, March 1 at 11:59 PM</p>
+					</div>
+					<div class="offer-code-banner__ticket" role="group" aria-label="Coupon code SOUP50">
+						<p class="offer-code-banner__ticket-label">Coupon Code</p>
+						<div class="offer-code-banner__ticket-row">
+							<p class="offer-code-banner__ticket-code" data-offer-code-value>SOUP50</p>
+							<button class="offer-code-banner__copy-button" type="button" data-offer-copy-button>Copy code</button>
+						</div>
+						<p class="offer-code-banner__ticket-meta">Paste this code at checkout to unlock the current offer.</p>
+						<p class="offer-code-banner__copy-status" data-offer-copy-status aria-live="polite">Tap &quot;Copy code&quot; and use it at checkout.</p>
+					</div>
+					<a class="offer-code-banner__cta" href="https://minutesoups.com/shop/">Shop and Apply Code</a>
+				</div>
+				<figure class="offer-code-banner__media">
+					<img
+						class="offer-code-banner__media-image"
+						src="http://minutesoups.com/wp-content/uploads/2026/02/dip_soup_minutes.webp"
+						alt="Minute Soups dip soup image highlighting the coupon offer"
+						loading="lazy"
+					/>
+				</figure>
+			</div>
+		</section>
+		
+
+<section class="customer-testimonials" aria-labelledby="customer-testimonials-title">
+<div class="customer-testimonials__container">
+<div class="customer-testimonials__header">
+<p class="customer-testimonials__eyebrow">Testimonials</p>
+<h2 id="customer-testimonials-title" class="customer-testimonials__title">WHAT OUR CUSTOMERS ARE SAYING</h2>
+<p class="customer-testimonials__intro">We value purity, tradition, and the science of nourishment. At Minute Soups, we offer wholesome, organic soups that bring health and comfort to every home. Rooted in nature and inspired by wellness, our journey is about making nutrition simple, accessible, and enjoyable. We&#039;re grateful to share our soups with families near and far, creating healthier lifestyles across the world</p>
+</div>
+<div class="customer-testimonials__grid">
+<article class="customer-testimonials__card">
+<div class="customer-testimonials__meta"><span class="customer-testimonials__avatar" aria-hidden="true">A</span></p>
+<div class="customer-testimonials__identity">
+<h3 class="customer-testimonials__name">Aparna</h3>
+<p class="customer-testimonials__role">Family Friend</p>
+</div>
+</div>
+<p class="customer-testimonials__stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+<p class="customer-testimonials__quote">&ldquo;I never thought soups could taste this fresh and natural. It feels like homemade goodness in every sip.&rdquo;</p>
+</article>
+<article class="customer-testimonials__card">
+<div class="customer-testimonials__meta"><span class="customer-testimonials__avatar" aria-hidden="true">R</span></p>
+<div class="customer-testimonials__identity">
+<h3 class="customer-testimonials__name">Rajesh</h3>
+<p class="customer-testimonials__role">Cousin</p>
+</div>
+</div>
+<p class="customer-testimonials__stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+<p class="customer-testimonials__quote">&ldquo;Minute Soups has become my evening routine &#8211; a healthy replacement for tea without missing out on warmth and comfort.&rdquo;</p>
+</article>
+<article class="customer-testimonials__card">
+<div class="customer-testimonials__meta"><span class="customer-testimonials__avatar" aria-hidden="true">M</span></p>
+<div class="customer-testimonials__identity">
+<h3 class="customer-testimonials__name">Meena</h3>
+<p class="customer-testimonials__role">Sister-in-law</p>
+</div>
+</div>
+<p class="customer-testimonials__stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+<p class="customer-testimonials__quote">&ldquo;As a mother, I love that it&#039;s organic and safe for kids. Quick, tasty, and wholesome &#8211; exactly what I need on busy days.&rdquo;</p>
+</article>
+<article class="customer-testimonials__card">
+<div class="customer-testimonials__meta"><span class="customer-testimonials__avatar" aria-hidden="true">V</span></p>
+<div class="customer-testimonials__identity">
+<h3 class="customer-testimonials__name">Vikram</h3>
+<p class="customer-testimonials__role">Friend</p>
+</div>
+</div>
+<p class="customer-testimonials__stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+<p class="customer-testimonials__quote">&ldquo;Finally, a soup that blends traditional flavors with modern convenience. It&#039;s nourishing and genuinely satisfying.&rdquo;</p>
+</article>
+</div>
+</div>
+</section>
+
+
+
+<section class="promo-banner" aria-label="Minutesoup promotional banner">
+  <div class="promo-banner__content">
+    <h2 class="promo-banner__title">DISCOVER YOUR DAILY WELLNESS RITUAL</h2>
+    <p class="promo-banner__subtitle">Premium herbal blends crafted for clean energy, calm focus, and a refined everyday routine.</p>
+    <a class="promo-banner__cta" href="/shop/">Shop Now</a>
+  </div>
+</section>
+
+
+
+<section class="before-after-section" aria-labelledby="before-after-title">
+  <div class="before-after-section__container">
+    <h2 id="before-after-title" class="before-after-section__title">BEST FOR YOU</h2>
+    <p class="before-after-section__description">See how raw herbal ingredients transform into refined Minutesoup wellness blends.</p>
+
+    <div class="before-after" data-before-after>
+      <div class="before-after__image before-after__image--after">
+        <img src="/wp-content/themes/deepwebstudio/assets/images/top-sellers/moringa-hover.jpg" alt="Finished Minute Soups moringa blend in product packaging" loading="lazy" />
+      </div>
+      <div class="before-after__image before-after__image--before" data-before-layer>
+        <img src="/wp-content/themes/deepwebstudio/assets/images/top-sellers/moringa.jpg" alt="Raw and natural moringa ingredients before blending" loading="lazy" />
+      </div>
+
+      <div
+        class="before-after__divider"
+        data-handle
+        role="slider"
+        tabindex="0"
+        aria-label="Before and after comparison handle"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="50"
+      >
+        <span class="before-after__handle-circle" aria-hidden="true">
+          <span class="before-after__handle-arrows">&#8596;</span>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="feature-band" aria-label="Why customers choose Minute Soups">
+  <div class="feature-band__container">
+    <article class="feature-band__item">
+      <span class="feature-band__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M20.8 5.6a4.9 4.9 0 0 0-6.9 0L12 7.5l-1.9-1.9a4.9 4.9 0 0 0-6.9 6.9l1.9 1.9L12 21.3l6.9-6.9 1.9-1.9a4.9 4.9 0 0 0 0-6.9Z" />
+        </svg>
+      </span>
+      <h3 class="feature-band__title">100% Satisfaction Guarantee</h3>
+      <p class="feature-band__text">Love it or we make it right &#8211; always risk free with Minute Soups.</p>
+    </article>
+
+    <article class="feature-band__item">
+      <span class="feature-band__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M2.5 6.5h12v9h-12z" />
+          <path d="M14.5 9h3.8l3.2 3.2v3.3h-7z" />
+          <circle cx="7.5" cy="18.5" r="2" />
+          <circle cx="17.5" cy="18.5" r="2" />
+        </svg>
+      </span>
+      <h3 class="feature-band__title">Fast 2-3 Day Shipping</h3>
+      <p class="feature-band__text">Quick dispatch with free shipping on qualifying orders above the threshold.</p>
+    </article>
+
+    <article class="feature-band__item">
+      <span class="feature-band__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M12 3.5c4.7 0 8.5 3.5 8.5 7.8S16.7 19 12 19c-1.4 0-2.8-.3-3.9-.8L4 20l1.3-3.4A7.3 7.3 0 0 1 3.5 11.3C3.5 7 7.3 3.5 12 3.5Z" />
+        </svg>
+      </span>
+      <h3 class="feature-band__title">Hands-on Customer Service</h3>
+      <p class="feature-band__text">Questions about ingredients or orders? <a class="feature-band__link" href="#">Contact us</a>.</p>
+    </article>
+
+    <article class="feature-band__item">
+      <span class="feature-band__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M19.5 4.5s-6 .2-9.3 3.5-3.5 9.3-3.5 9.3 6-.2 9.3-3.5 3.5-9.3 3.5-9.3Z" />
+          <path d="M9 15c1.5 0 3 .5 4.1 1.6" />
+        </svg>
+      </span>
+      <h3 class="feature-band__title">Eco-friendly Packaging</h3>
+      <p class="feature-band__text">Thoughtfully packed with lower-impact materials that are kinder to the planet.</p>
+    </article>
+  </div>
+</section>
+
+
+<footer class="wp-block-template-part">
+<footer class="luxury-footer" aria-label="Site footer">
+  <div class="luxury-footer__inner">
+    <div class="luxury-footer__grid">
+      <section class="luxury-footer__column luxury-footer__column--newsletter">
+
+      <h2 class="luxury-footer__heading">Newsletter</h2>
+
+
+        <p class="luxury-footer__muted">Get wellness drops, brewing tips, and curated Minute Soups updates first.</p>
+        <form id="newsletter-signup" class="luxury-footer__form" action="/wp-admin/admin-post.php" method="post">
+          <input type="hidden" name="action" value="deepwebstudio_subscribe_newsletter" />
+          <input class="luxury-footer__honeypot" type="text" name="newsletter_company" value="" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input
+            class="luxury-footer__input"
+            type="email"
+            name="newsletter_email"
+            placeholder="Enter your email"
+            aria-label="Email address"
+            required
+          />
+          <button class="luxury-footer__subscribe" type="submit">
+            <span>Subscribe</span>
+          </button>
+        </form>
+      </section>
+
+      <nav class="luxury-footer__column" aria-label="Service links">
+        <h2 class="luxury-footer__heading">Service</h2>
+        <ul class="luxury-footer__list">
+          <li><a href="/return-and-refund-policy/">Shipping &amp; Returns</a></li>
+
+<li><a href="https://minutesoups.com/track-order/">Track Your Order</a></li>
+
+
+          <li><a href="/faqs/">FAQ</a></li>
+          <li><a href="/contact-us/">Contact Support</a></li>
+        </ul>
+      </nav>
+
+      <nav class="luxury-footer__column" aria-label="About links">
+        <h2 class="luxury-footer__heading">About</h2>
+        <ul class="luxury-footer__list">
+          <li><a href="/our-story/">Our Story</a></li>
+          <li><a href="/shop/">Shop</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </nav>
+
+      <nav class="luxury-footer__column" aria-label="Legal links">
+        <h2 class="luxury-footer__heading">Legal</h2>
+        <ul class="luxury-footer__list">
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+          <li><a href="/return-and-refund-policy/">Refund Policy</a></li>
+          <li><a href="/shipping-policy/">Shipping Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="luxury-footer__bottom">
+      <div class="luxury-footer__bottom-left">
+        <div class="luxury-footer__social" aria-label="Social links">
+          <a href="https://www.instagram.com/minutesoups?igsh=ZWtyYXExNGlna3Uz" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="4.5" y="4.5" width="15" height="15" rx="4"></rect>
+              <circle cx="12" cy="12" r="3.3"></circle>
+              <circle cx="16.8" cy="7.3" r="0.9" fill="currentColor" stroke="none"></circle>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/people/Minutesoups/61579231834208/" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M13.5 20V12h2.7l.4-3h-3V7.1c0-.9.3-1.5 1.6-1.5h1.5V3.1c-.3 0-1.1-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8V9H8.5v3h2.3v8h2.7Z"></path>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/bhavadhariniminutesoups?utm_source=share&#038;utm_campaign=share_via&#038;utm_content=profile&#038;utm_medium=android_app" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="4.5" y="4.5" width="15" height="15" rx="2.8"></rect>
+              <path d="M8 10.5v6"></path>
+              <circle cx="8" cy="8" r="0.9" fill="currentColor" stroke="none"></circle>
+              <path d="M11.2 16.5v-3.2c0-1.1.7-1.8 1.7-1.8s1.7.7 1.7 1.8v3.2"></path>
+            </svg>
+          </a>
+          <a href="https://in.pinterest.com/minutesoups/?actingBusinessId=1110559726770698939" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M8 20l4-9"></path>
+              <path d="M10.7 14c.45 1.25 1.75 2 3 2a4.5 4.5 0 1 0 -4.5 -4.5c0 1.6.86 2.98 2 3.5"></path>
+            </svg>
+          </a>
+          <!-- <a href="#" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M5 5h3.6L19 19h-3.6L5 5Z"></path>
+              <path d="m19 5-5 5m-4 4-5 5"></path>
+            </svg>
+          </a> -->
+        </div>
+        <p class="luxury-footer__copyright">&copy; 2026 Minute Soups. All rights reserved.</p>
+      </div>
+
+      <div class="luxury-footer__payments" aria-label="Accepted payments">
+        <h2 class="luxury-footer__payments-title">Secure Payments</h2>
+        <p class="luxury-footer__payments-note">We don&#8217;t store your card details</p>
+        <ul class="payment-methods unstyled-list luxury-footer__payment-methods">
+          <!-- <li><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" aria-labelledby="pi-amazon"><title id="pi-amazon">Amazon</title><path d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z" fill="#000" fill-rule="nonzero" opacity=".07"></path><path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32" fill="#FFF" fill-rule="nonzero"></path><path d="M25.26 16.23c-1.697 1.48-4.157 2.27-6.275 2.27-2.97 0-5.644-1.3-7.666-3.463-.16-.17-.018-.402.173-.27 2.183 1.504 4.882 2.408 7.67 2.408 1.88 0 3.95-.46 5.85-1.416.288-.145.53.222.248.47v.001zm.706-.957c-.216-.328-1.434-.155-1.98-.078-.167.024-.193-.148-.043-.27.97-.81 2.562-.576 2.748-.305.187.272-.047 2.16-.96 3.063-.14.138-.272.064-.21-.12.205-.604.664-1.96.446-2.29h-.001z" fill="#F90" fill-rule="nonzero"></path><path d="M21.814 15.291c-.574-.498-.676-.73-.993-1.205-.947 1.012-1.618 1.315-2.85 1.315-1.453 0-2.587-.938-2.587-2.818 0-1.467.762-2.467 1.844-2.955.94-.433 2.25-.51 3.25-.628v-.235c0-.43.033-.94-.208-1.31-.212-.333-.616-.47-.97-.47-.66 0-1.25.353-1.392 1.085-.03.163-.144.323-.3.33l-1.677-.187c-.14-.033-.296-.153-.257-.38.386-2.125 2.223-2.766 3.867-2.766.84 0 1.94.234 2.604.9.842.82.762 1.918.762 3.11v2.818c0 .847.335 1.22.65 1.676.113.164.138.36-.003.482-.353.308-.98.88-1.326 1.2a.367.367 0 0 1-.414.038zm-1.659-2.533c.34-.626.323-1.214.323-1.918v-.392c-1.25 0-2.57.28-2.57 1.82 0 .782.386 1.31 1.05 1.31.487 0 .922-.312 1.197-.82z" fill="#221F1F"></path></svg></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pi-american_express" viewBox="0 0 38 24" width="38" height="24"><title id="pi-american_express">American Express</title><path fill="#000" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3Z" opacity=".07"></path><path fill="#006FCF" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32Z"></path><path fill="#FFF" d="M22.012 19.936v-8.421L37 11.528v2.326l-1.732 1.852L37 17.573v2.375h-2.766l-1.47-1.622-1.46 1.628-9.292-.02Z"></path><path fill="#006FCF" d="M23.013 19.012v-6.57h5.572v1.513h-3.768v1.028h3.678v1.488h-3.678v1.01h3.768v1.531h-5.572Z"></path><path fill="#006FCF" d="m28.557 19.012 3.083-3.289-3.083-3.282h2.386l1.884 2.083 1.89-2.082H37v.051l-3.017 3.23L37 18.92v.093h-2.307l-1.917-2.103-1.898 2.104h-2.321Z"></path><path fill="#FFF" d="M22.71 4.04h3.614l1.269 2.881V4.04h4.46l.77 2.159.771-2.159H37v8.421H19l3.71-8.421Z"></path><path fill="#006FCF" d="m23.395 4.955-2.916 6.566h2l.55-1.315h2.98l.55 1.315h2.05l-2.904-6.566h-2.31Zm.25 3.777.875-2.09.873 2.09h-1.748Z"></path><path fill="#006FCF" d="M28.581 11.52V4.953l2.811.01L32.84 9l1.456-4.046H37v6.565l-1.74.016v-4.51l-1.644 4.494h-1.59L30.35 7.01v4.51h-1.768Z"></path></svg></li>
+          <li><svg version="1.1" xmlns="http://www.w3.org/2000/svg" role="img" x="0" y="0" width="38" height="24" viewBox="0 0 165.521 105.965" xml:space="preserve" aria-labelledby="pi-apple_pay"><title id="pi-apple_pay">Apple Pay</title><path fill="#000" d="M150.698 0H14.823c-.566 0-1.133 0-1.698.003-.477.004-.953.009-1.43.022-1.039.028-2.087.09-3.113.274a10.51 10.51 0 0 0-2.958.975 9.932 9.932 0 0 0-4.35 4.35 10.463 10.463 0 0 0-.975 2.96C.113 9.611.052 10.658.024 11.696a70.22 70.22 0 0 0-.022 1.43C0 13.69 0 14.256 0 14.823v76.318c0 .567 0 1.132.002 1.699.003.476.009.953.022 1.43.028 1.036.09 2.084.275 3.11a10.46 10.46 0 0 0 .974 2.96 9.897 9.897 0 0 0 1.83 2.52 9.874 9.874 0 0 0 2.52 1.83c.947.483 1.917.79 2.96.977 1.025.183 2.073.245 3.112.273.477.011.953.017 1.43.02.565.004 1.132.004 1.698.004h135.875c.565 0 1.132 0 1.697-.004.476-.002.952-.009 1.431-.02 1.037-.028 2.085-.09 3.113-.273a10.478 10.478 0 0 0 2.958-.977 9.955 9.955 0 0 0 4.35-4.35c.483-.947.789-1.917.974-2.96.186-1.026.246-2.074.274-3.11.013-.477.02-.954.022-1.43.004-.567.004-1.132.004-1.699V14.824c0-.567 0-1.133-.004-1.699a63.067 63.067 0 0 0-.022-1.429c-.028-1.038-.088-2.085-.274-3.112a10.4 10.4 0 0 0-.974-2.96 9.94 9.94 0 0 0-4.35-4.35A10.52 10.52 0 0 0 156.939.3c-1.028-.185-2.076-.246-3.113-.274a71.417 71.417 0 0 0-1.431-.022C151.83 0 151.263 0 150.698 0z"></path><path fill="#FFF" d="M150.698 3.532l1.672.003c.452.003.905.008 1.36.02.793.022 1.719.065 2.583.22.75.135 1.38.34 1.984.648a6.392 6.392 0 0 1 2.804 2.807c.306.6.51 1.226.645 1.983.154.854.197 1.783.218 2.58.013.45.019.9.02 1.36.005.557.005 1.113.005 1.671v76.318c0 .558 0 1.114-.004 1.682-.002.45-.008.9-.02 1.35-.022.796-.065 1.725-.221 2.589a6.855 6.855 0 0 1-.645 1.975 6.397 6.397 0 0 1-2.808 2.807c-.6.306-1.228.511-1.971.645-.881.157-1.847.2-2.574.22-.457.01-.912.017-1.379.019-.555.004-1.113.004-1.669.004H14.801c-.55 0-1.1 0-1.66-.004a74.993 74.993 0 0 1-1.35-.018c-.744-.02-1.71-.064-2.584-.22a6.938 6.938 0 0 1-1.986-.65 6.337 6.337 0 0 1-1.622-1.18 6.355 6.355 0 0 1-1.178-1.623 6.935 6.935 0 0 1-.646-1.985c-.156-.863-.2-1.788-.22-2.578a66.088 66.088 0 0 1-.02-1.355l-.003-1.327V14.474l.002-1.325a66.7 66.7 0 0 1 .02-1.357c.022-.792.065-1.717.222-2.587a6.924 6.924 0 0 1 .646-1.981c.304-.598.7-1.144 1.18-1.623a6.386 6.386 0 0 1 1.624-1.18 6.96 6.96 0 0 1 1.98-.646c.865-.155 1.792-.198 2.586-.22.452-.012.905-.017 1.354-.02l1.677-.003h135.875"></path><g><g><path fill="#000" d="M43.508 35.77c1.404-1.755 2.356-4.112 2.105-6.52-2.054.102-4.56 1.355-6.012 3.112-1.303 1.504-2.456 3.959-2.156 6.266 2.306.2 4.61-1.152 6.063-2.858"></path><path fill="#000" d="M45.587 39.079c-3.35-.2-6.196 1.9-7.795 1.9-1.6 0-4.049-1.8-6.698-1.751-3.447.05-6.645 2-8.395 5.1-3.598 6.2-.95 15.4 2.55 20.45 1.699 2.5 3.747 5.25 6.445 5.151 2.55-.1 3.549-1.65 6.647-1.65 3.097 0 3.997 1.65 6.696 1.6 2.798-.05 4.548-2.5 6.247-5 1.95-2.85 2.747-5.6 2.797-5.75-.05-.05-5.396-2.101-5.446-8.251-.05-5.15 4.198-7.6 4.398-7.751-2.399-3.548-6.147-3.948-7.447-4.048"></path></g><g><path fill="#000" d="M78.973 32.11c7.278 0 12.347 5.017 12.347 12.321 0 7.33-5.173 12.373-12.529 12.373h-8.058V69.62h-5.822V32.11h14.062zm-8.24 19.807h6.68c5.07 0 7.954-2.729 7.954-7.46 0-4.73-2.885-7.434-7.928-7.434h-6.706v14.894z"></path><path fill="#000" d="M92.764 61.847c0-4.809 3.665-7.564 10.423-7.98l7.252-.442v-2.08c0-3.04-2.001-4.704-5.562-4.704-2.938 0-5.07 1.507-5.51 3.82h-5.252c.157-4.86 4.731-8.395 10.918-8.395 6.654 0 10.995 3.483 10.995 8.89v18.663h-5.38v-4.497h-.13c-1.534 2.937-4.914 4.782-8.579 4.782-5.406 0-9.175-3.222-9.175-8.057zm17.675-2.417v-2.106l-6.472.416c-3.64.234-5.536 1.585-5.536 3.95 0 2.288 1.975 3.77 5.068 3.77 3.95 0 6.94-2.522 6.94-6.03z"></path><path fill="#000" d="M120.975 79.652v-4.496c.364.051 1.247.103 1.715.103 2.573 0 4.029-1.09 4.913-3.899l.52-1.663-9.852-27.293h6.082l6.863 22.146h.13l6.862-22.146h5.927l-10.216 28.67c-2.34 6.577-5.017 8.735-10.683 8.735-.442 0-1.872-.052-2.261-.157z"></path></g></g></svg></li>
+          <li><svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" width="38" height="24" aria-labelledby="pi-diners_club"><title id="pi-diners_club">Diners Club</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"></path><path d="M12 12v3.7c0 .3-.2.3-.5.2-1.9-.8-3-3.3-2.3-5.4.4-1.1 1.2-2 2.3-2.4.4-.2.5-.1.5.2V12zm2 0V8.3c0-.3 0-.3.3-.2 2.1.8 3.2 3.3 2.4 5.4-.4 1.1-1.2 2-2.3 2.4-.4.2-.4.1-.4-.2V12zm7.2-7H13c3.8 0 6.8 3.1 6.8 7s-3 7-6.8 7h8.2c3.8 0 6.8-3.1 6.8-7s-3-7-6.8-7z" fill="#3086C8"></path></svg></li>
+          <li><svg viewBox="0 0 38 24" width="38" height="24" role="img" aria-labelledby="pi-discover" fill="none" xmlns="http://www.w3.org/2000/svg"><title id="pi-discover">Discover</title><path fill="#000" opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path><path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32z" fill="#fff"></path><path d="M3.57 7.16H2v5.5h1.57c.83 0 1.43-.2 1.96-.63.63-.52 1-1.3 1-2.11-.01-1.63-1.22-2.76-2.96-2.76zm1.26 4.14c-.34.3-.77.44-1.47.44h-.29V8.1h.29c.69 0 1.11.12 1.47.44.37.33.59.84.59 1.37 0 .53-.22 1.06-.59 1.39zm2.19-4.14h1.07v5.5H7.02v-5.5zm3.69 2.11c-.64-.24-.83-.4-.83-.69 0-.35.34-.61.8-.61.32 0 .59.13.86.45l.56-.73c-.46-.4-1.01-.61-1.62-.61-.97 0-1.72.68-1.72 1.58 0 .76.35 1.15 1.35 1.51.42.15.63.25.74.31.21.14.32.34.32.57 0 .45-.35.78-.83.78-.51 0-.92-.26-1.17-.73l-.69.67c.49.73 1.09 1.05 1.9 1.05 1.11 0 1.9-.74 1.9-1.81.02-.89-.35-1.29-1.57-1.74zm1.92.65c0 1.62 1.27 2.87 2.9 2.87.46 0 .86-.09 1.34-.32v-1.26c-.43.43-.81.6-1.29.6-1.08 0-1.85-.78-1.85-1.9 0-1.06.79-1.89 1.8-1.89.51 0 .9.18 1.34.62V7.38c-.47-.24-.86-.34-1.32-.34-1.61 0-2.92 1.28-2.92 2.88zm12.76.94l-1.47-3.7h-1.17l2.33 5.64h.58l2.37-5.64h-1.16l-1.48 3.7zm3.13 1.8h3.04v-.93h-1.97v-1.48h1.9v-.93h-1.9V8.1h1.97v-.94h-3.04v5.5zm7.29-3.87c0-1.03-.71-1.62-1.95-1.62h-1.59v5.5h1.07v-2.21h.14l1.48 2.21h1.32l-1.73-2.32c.81-.17 1.26-.72 1.26-1.56zm-2.16.91h-.31V8.03h.33c.67 0 1.03.28 1.03.82 0 .55-.36.85-1.05.85z" fill="#231F20"></path><path d="M20.16 12.86a2.931 2.931 0 100-5.862 2.931 2.931 0 000 5.862z" fill="url(#pi-paint0_linear)"></path><path opacity=".65" d="M20.16 12.86a2.931 2.931 0 100-5.862 2.931 2.931 0 000 5.862z" fill="url(#pi-paint1_linear)"></path><path d="M36.57 7.506c0-.1-.07-.15-.18-.15h-.16v.48h.12v-.19l.14.19h.14l-.16-.2c.06-.01.1-.06.1-.13zm-.2.07h-.02v-.13h.02c.06 0 .09.02.09.06 0 .05-.03.07-.09.07z" fill="#231F20"></path><path d="M36.41 7.176c-.23 0-.42.19-.42.42 0 .23.19.42.42.42.23 0 .42-.19.42-.42 0-.23-.19-.42-.42-.42zm0 .77c-.18 0-.34-.15-.34-.35 0-.19.15-.35.34-.35.18 0 .33.16.33.35 0 .19-.15.35-.33.35z" fill="#231F20"></path><path d="M37 12.984S27.09 19.873 8.976 23h26.023a2 2 0 002-1.984l.024-3.02L37 12.985z" fill="#F48120"></path><defs><linearGradient id="pi-paint0_linear" x1="21.657" y1="12.275" x2="19.632" y2="9.104" gradientUnits="userSpaceOnUse"><stop stop-color="#F89F20"></stop><stop offset=".25" stop-color="#F79A20"></stop><stop offset=".533" stop-color="#F68D20"></stop><stop offset=".62" stop-color="#F58720"></stop><stop offset=".723" stop-color="#F48120"></stop><stop offset="1" stop-color="#F37521"></stop></linearGradient><linearGradient id="pi-paint1_linear" x1="21.338" y1="12.232" x2="18.378" y2="6.446" gradientUnits="userSpaceOnUse"><stop stop-color="#F58720"></stop><stop offset=".359" stop-color="#E16F27"></stop><stop offset=".703" stop-color="#D4602C"></stop><stop offset=".982" stop-color="#D05B2E"></stop></linearGradient></defs></svg></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" aria-labelledby="pi-google_pay"><title id="pi-google_pay">Google Pay</title><path d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z" fill="#000" opacity=".07"></path><path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32" fill="#FFF"></path><path d="M18.093 11.976v3.2h-1.018v-7.9h2.691a2.447 2.447 0 0 1 1.747.692 2.28 2.28 0 0 1 .11 3.224l-.11.116c-.47.447-1.098.69-1.747.674l-1.673-.006zm0-3.732v2.788h1.698c.377.012.741-.135 1.005-.404a1.391 1.391 0 0 0-1.005-2.354l-1.698-.03zm6.484 1.348c.65-.03 1.286.188 1.778.613.445.43.682 1.03.65 1.649v3.334h-.969v-.766h-.049a1.93 1.93 0 0 1-1.673.931 2.17 2.17 0 0 1-1.496-.533 1.667 1.667 0 0 1-.613-1.324 1.606 1.606 0 0 1 .613-1.336 2.746 2.746 0 0 1 1.698-.515c.517-.02 1.03.093 1.49.331v-.208a1.134 1.134 0 0 0-.417-.901 1.416 1.416 0 0 0-.98-.368 1.545 1.545 0 0 0-1.319.717l-.895-.564a2.488 2.488 0 0 1 2.182-1.06zM23.29 13.52a.79.79 0 0 0 .337.662c.223.176.5.269.785.263.429-.001.84-.17 1.146-.472.305-.286.478-.685.478-1.103a2.047 2.047 0 0 0-1.324-.374 1.716 1.716 0 0 0-1.03.294.883.883 0 0 0-.392.73zm9.286-3.75l-3.39 7.79h-1.048l1.281-2.728-2.224-5.062h1.103l1.612 3.885 1.569-3.885h1.097z" fill="#5F6368"></path><path d="M13.986 11.284c0-.308-.024-.616-.073-.92h-4.29v1.747h2.451a2.096 2.096 0 0 1-.9 1.373v1.134h1.464a4.433 4.433 0 0 0 1.348-3.334z" fill="#4285F4"></path><path d="M9.629 15.721a4.352 4.352 0 0 0 3.01-1.097l-1.466-1.14a2.752 2.752 0 0 1-4.094-1.44H5.577v1.17a4.53 4.53 0 0 0 4.052 2.507z" fill="#34A853"></path><path d="M7.079 12.05a2.709 2.709 0 0 1 0-1.735v-1.17H5.577a4.505 4.505 0 0 0 0 4.075l1.502-1.17z" fill="#FBBC04"></path><path d="M9.629 8.44a2.452 2.452 0 0 1 1.74.68l1.3-1.293a4.37 4.37 0 0 0-3.065-1.183 4.53 4.53 0 0 0-4.027 2.5l1.502 1.171a2.715 2.715 0 0 1 2.55-1.875z" fill="#EA4335"></path></svg></li> -->
+          <li><svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" width="38" height="24" aria-labelledby="pi-master"><title id="pi-master">Mastercard</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"></path><circle fill="#EB001B" cx="15" cy="12" r="7"></circle><circle fill="#F79E1B" cx="23" cy="12" r="7"></circle><path fill="#FF5F00" d="M22 12c0-2.4-1.2-4.5-3-5.7-1.8 1.3-3 3.4-3 5.7s1.2 4.5 3 5.7c1.8-1.2 3-3.3 3-5.7z"></path></svg></li>
+          <li><img src="/wp-content/themes/deepwebstudio/assets/images/payments/bhim-logo.svg" alt="BHIM" width="38" height="24" loading="lazy" decoding="async" /></li>
+          <li><img src="/wp-content/themes/deepwebstudio/assets/images/payments/upi-logo.png" alt="UPI" width="38" height="24" loading="lazy" decoding="async" /></li>
+          <!-- <li><svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" width="38" height="24" role="img" aria-labelledby="pi-paypal"><title id="pi-paypal">PayPal</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"></path><path fill="#003087" d="M23.9 8.3c.2-1 0-1.7-.6-2.3-.6-.7-1.7-1-3.1-1h-4.1c-.3 0-.5.2-.6.5L14 15.6c0 .2.1.4.3.4H17l.4-3.4 1.8-2.2 4.7-2.1z"></path><path fill="#3086C8" d="M23.9 8.3l-.2.2c-.5 2.8-2.2 3.8-4.6 3.8H18c-.3 0-.5.2-.6.5l-.6 3.9-.2 1c0 .2.1.4.3.4H19c.3 0 .5-.2.5-.4v-.1l.4-2.4v-.1c0-.2.3-.4.5-.4h.3c2.1 0 3.7-.8 4.1-3.2.2-1 .1-1.8-.4-2.4-.1-.5-.3-.7-.5-.8z"></path><path fill="#012169" d="M23.3 8.1c-.1-.1-.2-.1-.3-.1-.1 0-.2 0-.3-.1-.3-.1-.7-.1-1.1-.1h-3c-.1 0-.2 0-.2.1-.2.1-.3.2-.3.4l-.7 4.4v.1c0-.3.3-.5.6-.5h1.3c2.5 0 4.1-1 4.6-3.8v-.2c-.1-.1-.3-.2-.5-.2h-.1z"></path></svg></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" aria-labelledby="pi-shopify_pay"><title id="pi-shopify_pay">Shop Pay</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z" fill="#000"></path><path d="M35.889 0C37.05 0 38 .982 38 2.182v19.636c0 1.2-.95 2.182-2.111 2.182H2.11C.95 24 0 23.018 0 21.818V2.182C0 .982.95 0 2.111 0H35.89z" fill="#5A31F4"></path><path d="M9.35 11.368c-1.017-.223-1.47-.31-1.47-.705 0-.372.306-.558.92-.558.54 0 .934.238 1.225.704a.079.079 0 00.104.03l1.146-.584a.082.082 0 00.032-.114c-.475-.831-1.353-1.286-2.51-1.286-1.52 0-2.464.755-2.464 1.956 0 1.275 1.15 1.597 2.17 1.82 1.02.222 1.474.31 1.474.705 0 .396-.332.582-.993.582-.612 0-1.065-.282-1.34-.83a.08.08 0 00-.107-.035l-1.143.57a.083.083 0 00-.036.111c.454.92 1.384 1.437 2.627 1.437 1.583 0 2.539-.742 2.539-1.98s-1.155-1.598-2.173-1.82v-.003zM15.49 8.855c-.65 0-1.224.232-1.636.646a.04.04 0 01-.069-.03v-2.64a.08.08 0 00-.08-.081H12.27a.08.08 0 00-.08.082v8.194a.08.08 0 00.08.082h1.433a.08.08 0 00.081-.082v-3.594c0-.695.528-1.227 1.239-1.227.71 0 1.226.521 1.226 1.227v3.594a.08.08 0 00.081.082h1.433a.08.08 0 00.081-.082v-3.594c0-1.51-.981-2.577-2.355-2.577zM20.753 8.62c-.778 0-1.507.24-2.03.588a.082.082 0 00-.027.109l.632 1.088a.08.08 0 00.11.03 2.5 2.5 0 011.318-.366c1.25 0 2.17.891 2.17 2.068 0 1.003-.736 1.745-1.669 1.745-.76 0-1.288-.446-1.288-1.077 0-.361.152-.657.548-.866a.08.08 0 00.032-.113l-.596-1.018a.08.08 0 00-.098-.035c-.799.299-1.359 1.018-1.359 1.984 0 1.46 1.152 2.55 2.76 2.55 1.877 0 3.227-1.313 3.227-3.195 0-2.018-1.57-3.492-3.73-3.492zM28.675 8.843c-.724 0-1.373.27-1.845.746-.026.027-.069.007-.069-.029v-.572a.08.08 0 00-.08-.082h-1.397a.08.08 0 00-.08.082v8.182a.08.08 0 00.08.081h1.433a.08.08 0 00.081-.081v-2.683c0-.036.043-.054.069-.03a2.6 2.6 0 001.808.7c1.682 0 2.993-1.373 2.993-3.157s-1.313-3.157-2.993-3.157zm-.271 4.929c-.956 0-1.681-.768-1.681-1.783s.723-1.783 1.681-1.783c.958 0 1.68.755 1.68 1.783 0 1.027-.713 1.783-1.681 1.783h.001z" fill="#fff"></path></svg></li> -->
+          <li><svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" width="38" height="24" aria-labelledby="pi-visa"><title id="pi-visa">Visa</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"></path><path d="M28.3 10.1H28c-.4 1-.7 1.5-1 3h1.9c-.3-1.5-.3-2.2-.6-3zm2.9 5.9h-1.7c-.1 0-.1 0-.2-.1l-.2-.9-.1-.2h-2.4c-.1 0-.2 0-.2.2l-.3.9c0 .1-.1.1-.1.1h-2.1l.2-.5L27 8.7c0-.5.3-.7.8-.7h1.5c.1 0 .2 0 .2.2l1.4 6.5c.1.4.2.7.2 1.1.1.1.1.1.1.2zm-13.4-.3l.4-1.8c.1 0 .2.1.2.1.7.3 1.4.5 2.1.4.2 0 .5-.1.7-.2.5-.2.5-.7.1-1.1-.2-.2-.5-.3-.8-.5-.4-.2-.8-.4-1.1-.7-1.2-1-.8-2.4-.1-3.1.6-.4.9-.8 1.7-.8 1.2 0 2.5 0 3.1.2h.1c-.1.6-.2 1.1-.4 1.7-.5-.2-1-.4-1.5-.4-.3 0-.6 0-.9.1-.2 0-.3.1-.4.2-.2.2-.2.5 0 .7l.5.4c.4.2.8.4 1.1.6.5.3 1 .8 1.1 1.4.2.9-.1 1.7-.9 2.3-.5.4-.7.6-1.4.6-1.4 0-2.5.1-3.4-.2-.1.2-.1.2-.2.1zm-3.5.3c.1-.7.1-.7.2-1 .5-2.2 1-4.5 1.4-6.7.1-.2.1-.3.3-.3H18c-.2 1.2-.4 2.1-.7 3.2-.3 1.5-.6 3-1 4.5 0 .2-.1.2-.3.2M5 8.2c0-.1.2-.2.3-.2h3.4c.5 0 .9.3 1 .8l.9 4.4c0 .1 0 .1.1.2 0-.1.1-.1.1-.1l2.1-5.1c-.1-.1 0-.2.1-.2h2.1c0 .1 0 .1-.1.2l-3.1 7.3c-.1.2-.1.3-.2.4-.1.1-.3 0-.5 0H9.7c-.1 0-.2 0-.2-.2L7.9 9.5c-.2-.2-.5-.5-.9-.6-.6-.3-1.7-.5-1.9-.5L5 8.2z" fill="#142688"></path></svg></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="luxury-footer__credit">Website Developed by <a href="https://deepwebstudio.in" target="_blank" rel="noopener noreferrer">deepwebstudio.in</a></p>
+  </div>
+</footer>
+
+</footer>
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/deepwebstudio/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+	<script>
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+	</script>
+	<link rel='stylesheet' id='wc-blocks-style-css' href='https://minutesoups.com/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-10.5.2' media='all' />
+<script id="wp-block-template-skip-link-js-after">
+	( function() {
+		var skipLinkTarget = document.querySelector( 'main' ),
+			sibling,
+			skipLinkTargetID,
+			skipLink;
+
+		// Early exit if a skip-link target can't be located.
+		if ( ! skipLinkTarget ) {
+			return;
+		}
+
+		/*
+		 * Get the site wrapper.
+		 * The skip-link will be injected in the beginning of it.
+		 */
+		sibling = document.querySelector( '.wp-site-blocks' );
+
+		// Early exit if the root element was not found.
+		if ( ! sibling ) {
+			return;
+		}
+
+		// Get the skip-link target's ID, and generate one if it doesn't exist.
+		skipLinkTargetID = skipLinkTarget.id;
+		if ( ! skipLinkTargetID ) {
+			skipLinkTargetID = 'wp--skip-link--target';
+			skipLinkTarget.id = skipLinkTargetID;
+		}
+
+		// Create the skip link.
+		skipLink = document.createElement( 'a' );
+		skipLink.classList.add( 'skip-link', 'screen-reader-text' );
+		skipLink.id = 'wp-skip-link';
+		skipLink.href = '#' + skipLinkTargetID;
+		skipLink.innerText = 'Skip to content';
+
+		// Inject the skip link.
+		sibling.parentElement.insertBefore( skipLink, sibling );
+	}() );
+	
+//# sourceURL=wp-block-template-skip-link-js-after
+</script>
+<script src="https://minutesoups.com/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1" id="wp-hooks-js"></script>
+<script src="https://minutesoups.com/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script src="https://minutesoups.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5" id="swv-js"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/minutesoups.com\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script src="https://minutesoups.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5" id="contact-form-7-js"></script>
+<script id="hostinger-reach-subscription-block-view-js-extra">
+var hostinger_reach_subscription_block_data = {"endpoint":"https://minutesoups.com/wp-json/hostinger-reach/v1/contact","nonce":"42e4b297f7","translations":{"thanks":"Thanks for subscribing.","error":"Something went wrong. Please try again."}};
+//# sourceURL=hostinger-reach-subscription-block-view-js-extra
+</script>
+<script src="https://minutesoups.com/wp-content/plugins/hostinger-reach/frontend/dist/blocks/subscription-view.js?ver=1771660349" id="hostinger-reach-subscription-block-view-js"></script>
+<script src="https://minutesoups.com/wp-content/themes/deepwebstudio/assets/js/hero-slider.js?ver=1771858584" id="deepwebstudio-hero-slider-js"></script>
+<script src="https://minutesoups.com/wp-content/themes/deepwebstudio/assets/js/top-sellers-carousel.js?ver=1771858584" id="deepwebstudio-top-sellers-carousel-js"></script>
+<script src="https://minutesoups.com/wp-content/themes/deepwebstudio/assets/js/before-after-slider.js?ver=1771858584" id="deepwebstudio-before-after-slider-js"></script>
+<script src="https://minutesoups.com/wp-content/themes/deepwebstudio/assets/js/offer-code-banner.js?ver=1771858584" id="deepwebstudio-offer-code-banner-js"></script>
+<script id="deepwebstudio-product-page-js-extra">
+var deepwebstudioCart = {"ajaxUrl":"https://minutesoups.com/wp-admin/admin-ajax.php","nonce":"6f607ebd00","i18n":{"adding":"Adding...","added":"Added to cart","error":"Unable to add this product right now."}};
+//# sourceURL=deepwebstudio-product-page-js-extra
+</script>
+<script src="https://minutesoups.com/wp-content/themes/deepwebstudio/assets/js/product-page.js?ver=1771858584" id="deepwebstudio-product-page-js"></script>
+<script src="https://minutesoups.com/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=10.5.2" id="sourcebuster-js-js"></script>
+<script id="wc-order-attribution-js-extra">
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https://minutesoups.com/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra
+</script>
+<script src="https://minutesoups.com/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=10.5.2" id="wc-order-attribution-js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://minutesoups.com/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://minutesoups.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+		<div class="dws-mini-cart" data-mini-cart-root hidden>
+			<button class="dws-mini-cart__overlay" type="button" data-mini-cart-close aria-label="Close cart"></button>
+			<aside class="dws-mini-cart__drawer" role="dialog" aria-modal="true" aria-label="Mini cart">
+				<header class="dws-mini-cart__header">
+					<h2 class="dws-mini-cart__title">
+						Your Cart						<span class="dws-mini-cart__count" data-mini-cart-count>0</span>
+					</h2>
+					<button class="dws-mini-cart__close" type="button" data-mini-cart-close aria-label="Close cart">&times;</button>
+				</header>
+				<div class="dws-mini-cart__content" data-mini-cart-content>
+					
+
+	<p class="woocommerce-mini-cart__empty-message">No products in the cart.</p>
+
+
+				</div>
+				<footer class="dws-mini-cart__footer">
+					<div class="dws-mini-cart__subtotal-row">
+						<span>Subtotal</span>
+						<strong data-mini-cart-subtotal><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&#8377;</span>0.00</span></strong>
+					</div>
+					<div class="dws-mini-cart__actions">
+						<a class="dws-mini-cart__button dws-mini-cart__button--ghost" href="https://minutesoups.com/cart/">View Cart</a>
+						<a class="dws-mini-cart__button dws-mini-cart__button--solid" href="https://minutesoups.com/checkout/">Checkout</a>
+					</div>
+				</footer>
+			</aside>
+		</div>
+				<a
+			class="dws-whatsapp-float"
+			href="https://wa.me/7305193771"
+			target="_blank"
+			rel="noopener noreferrer"
+			aria-label="Chat on WhatsApp"
+		>
+			<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+				<path d="M19.05 4.94A10.45 10.45 0 0 0 12.03 2a9.94 9.94 0 0 0-8.57 15.07L2 22l5.11-1.34a9.95 9.95 0 0 0 4.75 1.22h.01a9.94 9.94 0 0 0 7.18-16.94Zm-7.18 15.27h-.01a8.25 8.25 0 0 1-4.2-1.14l-.3-.17-3.03.79.81-2.95-.2-.31a8.26 8.26 0 0 1 6.93-12.77 8.25 8.25 0 0 1 8.27 8.24 8.26 8.26 0 0 1-8.27 8.31Zm4.53-6.19c-.25-.13-1.48-.73-1.71-.82-.23-.08-.39-.13-.56.13-.17.25-.64.82-.79.98-.15.17-.3.19-.56.07a6.74 6.74 0 0 1-1.99-1.23 7.44 7.44 0 0 1-1.37-1.71c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.42.08-.16.04-.31-.02-.43-.07-.13-.56-1.34-.77-1.84-.2-.48-.4-.41-.56-.42h-.48a.93.93 0 0 0-.68.31c-.23.25-.88.86-.88 2.1 0 1.23.9 2.42 1.02 2.59.12.16 1.76 2.69 4.26 3.77.6.25 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.48-.6 1.69-1.2.21-.59.21-1.09.14-1.2-.06-.11-.22-.17-.47-.3Z"/>
+			</svg>
+		</a>
+		</body>
+</html>
+
+
+<!-- Page cached by LiteSpeed Cache 7.7 on 2026-02-23 14:56:34 -->
